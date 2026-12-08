@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/pet-adoption/'
+    base: '/pet-adoption/',
     plugins: [
       react(),
       tailwindcss(),
