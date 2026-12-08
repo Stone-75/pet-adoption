@@ -27,7 +27,7 @@ export interface Animal {
   slides: AnimalSlide[];
 }
 
-export const HERO_IMAGE = `${base}src/assets/images/hero_shelter_friends_1795580625632.jpg';
+export const HERO_IMAGE = `${base}src/assets/images/hero_shelter_friends_1795580625632.jpg`;
 
 export const ANIMALS: Animal[] = [
   {
@@ -48,14 +48,14 @@ export const ANIMALS: Animal[] = [
       {
         id: 'mochi-1',
         kind: 'photo',
-        src: `${base}src/assets/images/dog_mochi_1_1795580625476.jpg',
+        src: `${base}src/assets/images/dog_mochi_1_1795580625476.jpg`,
         alt: '麻糬在溫暖客廳地毯上露出開心笑容的正面照片',
         caption: '在暖窩客廳乖巧坐好等點心',
       },
       {
         id: 'mochi-2',
         kind: 'photo',
-        src: `${base}src/assets/images/dog_mochi_2_1795580625466.jpg',
+        src: `${base}src/assets/images/dog_mochi_2_1795580625466.jpg`,
         alt: '麻糬在陽光草地上奔跑的活潑模樣',
         caption: '每天最期待的草地放電時光',
       },
@@ -79,14 +79,14 @@ export const ANIMALS: Animal[] = [
       {
         id: 'milktea-1',
         kind: 'photo',
-        src: `${base}src/assets/images/cat_milktea_1_1795580628461.jpg',
+        src: `${base}src/assets/images/cat_milktea_1_1795580628461.jpg`,
         alt: '奶茶坐在陽光灑落的木窗台上溫柔望向鏡頭',
         caption: '最愛在午後木窗台享受日光浴',
       },
       {
         id: 'milktea-2',
         kind: 'photo',
-        src: `${base}src/assets/images/cat_milktea_2_1795580628304.jpg',
+        src: `${base}src/assets/images/cat_milktea_2_1795580628304.jpg`,
         alt: '奶茶蜷縮在針織毛毯上香甜午睡',
         caption: '抱著小肉球進入甜甜夢鄉',
       },
@@ -110,14 +110,14 @@ export const ANIMALS: Animal[] = [
       {
         id: 'croissant-1',
         kind: 'photo',
-        src: `${base}src/assets/images/dog_croissant_1_1795580626307.jpg',
+        src: `${base}src/assets/images/dog_croissant_1_1795580626307.jpg`,
         alt: '可頌乖巧地坐在溫暖米色亞麻沙發上',
         caption: '沙發上的小小微笑守護員',
       },
       {
         id: 'croissant-2',
         kind: 'photo',
-        src: `${base}src/assets/images/dog_croissant_2_1795580627056.jpg',
+        src: `${base}src/assets/images/dog_croissant_2_1795580627056.jpg`,
         alt: '可頌趴在陽光明媚的花園木露台上休息',
         caption: '庭院露台的悠閒放空日常',
       },
@@ -141,14 +141,14 @@ export const ANIMALS: Animal[] = [
       {
         id: 'sesame-1',
         kind: 'photo',
-        src: `${base}src/assets/images/cat_sesame_1_1795580629013.jpg',
+        src: `${base}src/assets/images/cat_sesame_1_1795580629013.jpg`,
         alt: '芝麻端正地坐在橡木椅上展現紳士氣質',
         caption: '優雅的黑白色燕尾服小紳士',
       },
       {
         id: 'sesame-2',
         kind: 'photo',
-        src: `${base}src/assets/images/cat_sesame_2_1795580629308.jpg',
+        src: `${base}src/assets/images/cat_sesame_2_1795580629308.jpg`,
         alt: '芝麻伸出白色前爪玩羽毛逗貓棒',
         caption: '遇到羽毛玩具立刻變身好奇寶寶',
       },
@@ -172,14 +172,14 @@ export const ANIMALS: Animal[] = [
       {
         id: 'pudding-1',
         kind: 'photo',
-        src: `${base}src/assets/images/dog_pudding_1_1795580627689.jpg',
+        src: `${base}src/assets/images/dog_pudding_1_1795580627689.jpg`,
         alt: '布丁坐在暖陽客廳裡露出好奇又真誠的眼神',
         caption: '總是歪著頭認真聽你說話',
       },
       {
         id: 'pudding-2',
         kind: 'photo',
-        src: `${base}src/assets/images/dog_pudding_2_1795580627719.jpg',
+        src: `${base}src/assets/images/dog_pudding_2_1795580627719.jpg`,
         alt: '布丁咬著彩色繩結玩具在陽光草地上奔跑',
         caption: '咬著最愛的繩結玩具奔向你',
       },
@@ -203,7 +203,7 @@ export const ANIMALS: Animal[] = [
       {
         id: 'puff-1',
         kind: 'photo',
-        src: `${base}src/assets/images/cat_puff_2_1795580630231.jpg',
+        src: `${base}src/assets/images/cat_puff_2_1795580630231.jpg`,
         alt: '泡芙在彩色編織地毯上開心地撲向毛線球',
         caption: '全力追逐藍色毛線球的小探險家',
       },
