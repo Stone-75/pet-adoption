@@ -1,0 +1,6 @@
+{
+  "name": "毛孩暖窩 — 動物認養與中途之家",
+  "description": "溫馨活潑的動物認養平台，提供待認養狗狗與貓咪的照片輪播、個性與健康資訊、分類篩選與線上認養申請。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
